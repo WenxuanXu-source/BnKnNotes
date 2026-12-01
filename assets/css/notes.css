@@ -3,6 +3,8 @@
    Same palette as www.wenxuanxu.uk and library.wenxuanxu.uk, kept quieter.
    ========================================================================== */
 
+[hidden] { display: none !important; }
+
 :root {
   --font-latin: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
   --font-cjk: "Songti TC", "Songti SC", "Source Han Serif TC", "Noto Serif TC", "Noto Serif CJK TC", STSong, serif;
