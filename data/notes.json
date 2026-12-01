@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updated": "2026-12-01",
+  "categories": [
+    {
+      "id": "reading",
+      "name": "閱讀札記",
+      "description": "逐書的閱讀記錄與摘記。",
+      "order": 1
+    },
+    {
+      "id": "philology",
+      "name": "語文學",
+      "description": "文字、音韻、訓詁與文獻學。",
+      "order": 2
+    },
+    {
+      "id": "history",
+      "name": "史學",
+      "description": "史料、史學史與歷史研究。",
+      "order": 3
+    },
+    {
+      "id": "philosophy",
+      "name": "哲學",
+      "description": "哲學問題與思想史。",
+      "order": 4
+    },
+    {
+      "id": "method",
+      "name": "方法",
+      "description": "研究方法、工具與工作流。",
+      "order": 5
+    }
+  ],
+  "notes": []
+}

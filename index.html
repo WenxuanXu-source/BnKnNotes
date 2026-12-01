@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenxuan Xu's Notes</title>
+  <meta name="description" content="Reading notes, research notes and citation comments by Wenxuan Xu.">
+  <meta name="author" content="Wenxuan Xu">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0a0a0c" data-dynamic>
+  <link rel="canonical" href="https://notes.wenxuanxu.uk/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wenxuan Xu's Notes">
+  <meta property="og:title" content="Wenxuan Xu's Notes">
+  <meta property="og:description" content="Reading notes, research notes and citation comments.">
+  <meta property="og:url" content="https://notes.wenxuanxu.uk/">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+  <link rel="preload" href="assets/css/notes.css" as="style">
+  <link rel="stylesheet" href="assets/css/notes.css">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('wxn-theme');
+        var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (error) {}
+    })();
+  </script>
+  <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Wenxuan Xu's Notes",
+    "url": "https://notes.wenxuanxu.uk/",
+    "description": "Reading notes, research notes and citation comments.",
+    "author": {
+      "@type": "Person",
+      "name": "Wenxuan Xu",
+      "url": "https://www.wenxuanxu.uk/"
+    },
+    "isPartOf": { "@type": "WebSite", "name": "Wenxuan Xu", "url": "https://www.wenxuanxu.uk/" }
+  }</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至筆記</a>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Wenxuan Xu's Notes 首頁">
+        <img class="brand-icon" src="assets/favicon/apple-touch-icon.png" alt="" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-name">Wenxuan Xu's Notes</span>
+          <span class="brand-domain">notes.wenxuanxu.uk</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主要導覽">
+        <a href="#notes" data-view-link="notes" class="is-active">Notes</a>
+        <a href="#comments" data-view-link="comments">Comments</a>
+        <a href="#about">About</a>
+        <a href="https://library.wenxuanxu.uk/" target="_blank" rel="noopener">Library <span aria-hidden="true">↗</span></a>
+        <a href="https://www.wenxuanxu.uk/" target="_blank" rel="noopener">Main site <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="header-controls">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="切換主題" title="切換主題">
+          <svg class="theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path></svg>
+          <svg class="theme-icon-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="site-title">
+      <div class="plaque" id="site-title">
+        <span class="plaque-corner plaque-corner--tl" aria-hidden="true"></span>
+        <span class="plaque-corner plaque-corner--tr" aria-hidden="true"></span>
+        <span class="plaque-corner plaque-corner--bl" aria-hidden="true"></span>
+        <span class="plaque-corner plaque-corner--br" aria-hidden="true"></span>
+        <img class="plaque-icon" src="assets/favicon/apple-touch-icon.png" alt="Wenxuan Xu" width="64" height="64">
+        <span class="plaque-line-one">Wenxuan Xu's Notes</span>
+        <span class="plaque-line-two">notes.wenxuanxu.uk</span>
+      </div>
+      <p class="hero-intro">閱讀札記、研究筆記，以及對書目的逐條評論。書目 citation 在 <a href="https://library.wenxuanxu.uk/" target="_blank" rel="noopener">Library</a> 展示；本頁只收筆記與評論。</p>
+      <div class="hero-stats" aria-label="筆記統計">
+        <div><strong id="stat-notes">—</strong><span>Notes</span></div>
+        <div><strong id="stat-comments">—</strong><span>Comments</span></div>
+        <div><strong id="stat-cited">—</strong><span>Cited books</span></div>
+        <div><strong id="stat-categories">—</strong><span>Categories</span></div>
+      </div>
+    </section>
+
+    <section class="notebook" id="notebook" aria-labelledby="notebook-title">
+      <div class="view-tabs" role="tablist" aria-label="檢視">
+        <button class="view-tab is-active" type="button" role="tab" data-view="notes" aria-selected="true">Notes</button>
+        <button class="view-tab" type="button" role="tab" data-view="comments" aria-selected="false">Comments</button>
+      </div>
+
+      <div id="view-notes">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The notebook</p>
+            <h2 id="notebook-title">閱讀與研究筆記</h2>
+          </div>
+          <p class="section-hint">由 Control 維護；點擊筆記閱讀全文。</p>
+        </div>
+        <div class="toolbar">
+          <label class="search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input id="note-search" type="search" placeholder="搜尋筆記標題、正文、標籤…" autocomplete="off">
+          </label>
+          <label class="select-field">
+            <span class="sr-only">類別</span>
+            <select id="note-category"><option value="all">全部類別</option></select>
+          </label>
+        </div>
+        <p class="result-count" id="note-count" aria-live="polite">載入筆記…</p>
+        <div class="notes-grid" id="notes-grid"></div>
+        <p class="empty" id="notes-empty" hidden>尚無筆記。筆記可在 Control 的「筆記管理」中新增。</p>
+      </div>
+
+      <article id="note-reader" class="note-reader" hidden>
+        <a class="back-link" href="#notes" id="note-back">← 返回筆記列表</a>
+        <p class="eyebrow" id="reader-category"></p>
+        <h1 class="reader-title" id="reader-title"></h1>
+        <p class="reader-meta" id="reader-meta"></p>
+        <div class="reader-tags" id="reader-tags"></div>
+        <div class="note-body" id="reader-body"></div>
+        <div class="reader-citations" id="reader-citations" hidden></div>
+      </article>
+
+      <div id="view-comments" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Marginalia</p>
+            <h2>逐書評論</h2>
+          </div>
+          <p class="section-hint">評論不在 Library 顯示，只在這裡發佈。</p>
+        </div>
+        <div id="citation-filter" class="filter-banner" hidden></div>
+        <div class="toolbar">
+          <label class="search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input id="comment-search" type="search" placeholder="搜尋評論、書名或作者…" autocomplete="off">
+          </label>
+        </div>
+        <p class="result-count" id="comment-count" aria-live="polite">載入評論…</p>
+        <div class="comments-list" id="comments-list"></div>
+        <p class="empty" id="comments-empty" hidden>尚無評論。評論可在 Control 的「圖書館管理」中為每條 citation 新增。</p>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about-card">
+        <p class="eyebrow">About this notebook</p>
+        <h2 id="about-title">書目之外，逐頁留下的話</h2>
+        <p>筆記與評論由 <a href="https://control.wenxuanxu.uk/" target="_blank" rel="noopener">Control</a> 統一管理：獨立筆記存放在本倉庫，逐書評論則隨 citation 存放在 <a href="https://library.wenxuanxu.uk/" target="_blank" rel="noopener">Library</a>。Library 只展示書目，不展示評論。</p>
+        <div class="about-links">
+          <a href="https://library.wenxuanxu.uk/" target="_blank" rel="noopener">Library <span aria-hidden="true">↗</span></a>
+          <a href="https://museion.wenxuanxu.uk/" target="_blank" rel="noopener">Museion <span aria-hidden="true">↗</span></a>
+          <a href="https://www.wenxuanxu.uk/" target="_blank" rel="noopener">主網站 <span aria-hidden="true">↗</span></a>
+          <a href="https://archive.wenxuanxu.uk/" target="_blank" rel="noopener">Archive <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Wenxuan Xu's Notes</span>
+    <span>閱讀札記、研究筆記與逐書評論</span>
+    <span>© <span id="footer-year"></span> Wenxuan Xu</span>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="noscript">此頁需要 JavaScript 才能載入筆記。</p></noscript>
+
+  <script type="module" src="assets/js/notes.js"></script>
+</body>
+</html>
